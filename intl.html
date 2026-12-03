@@ -153,6 +153,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 @keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}}
 .rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}.rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.fab{animation:none}}
+.extras{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:26px}@media(max-width:860px){.extras{grid-template-columns:1fr}}.ex{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 26px;display:flex;gap:18px;align-items:flex-start}.ex .ic{flex:none;width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:rgba(34,197,94,.12);font-size:26px}.ex h3{font-size:20px;margin:0 0 4px}.ex .p{font:900 24px Archivo,sans-serif;color:var(--acc);margin:2px 0 8px}.ex p{color:var(--mut);margin:0 0 14px;font-size:15px}.ex .btn{min-height:44px;padding:10px 16px;font-size:14.5px}
 </style>
 </head>
 <body>
@@ -231,7 +232,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <section id="precios" class="alt"><div class="wrap">
   <span class="eyebrow" data-en="Clear pricing">Precios claros</span>
   <h2 data-en="Choose your website">Escoja su página</h2>
-  <p class="lead" data-en="One-time payment in US dollars, no monthly fees. Final price depends on what your business needs.">Un solo pago en dólares, sin mensualidades. El precio final depende de lo que su negocio necesite.</p>
+  <p class="lead" data-en="The website is a one-time payment in US dollars, no required monthly fees. Final price depends on what your business needs.">La página se paga una sola vez, en dólares, sin mensualidades obligatorias. El precio final depende de lo que su negocio necesite.</p>
   <div class="prices">
     <div class="pr rv"><h3>Básica</h3><div class="amt">US$199</div><small style="color:var(--mut)">Para empezar a vender por internet</small>
       <ul><li>Página para celular y computador</li><li>Botón de WhatsApp</li><li>Fotos, carta o servicios</li><li>Mapa y horario</li><li>Link gratis para compartir</li></ul>
@@ -242,6 +243,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     <div class="pr rv"><h3>Crecer</h3><div class="amt">US$499</div><small style="color:var(--mut)">Para llenar su WhatsApp de clientes</small>
       <ul><li>Todo lo de la Negocio</li><li>Campaña de Google Ads</li><li>Aparece de primero cuando lo buscan</li><li>Informe de resultados</li><li>Acompañamiento el primer mes</li></ul>
       <a class="btn ghost" data-wa="Hola Juan Camilo, me interesa el paquete Crecer con Google Ads." href="#">Quiero crecer</a></div>
+  </div>
+    <div class="extras">
+    <div class="ex rv"><div class="ic">📱</div><div><h3 data-en="QR digital menu">Menú digital con QR</h3><div class="p">US$59</div><p data-en="Your menu on your customers' phones: they scan the code at the table and see dishes, photos and prices. Ideal for restaurants, cafés and bars.">Su carta en el celular de sus clientes: escanean el código en la mesa y ven platos, fotos y precios. Ideal para restaurantes, cafés y bares.</p><a class="btn ghost" data-wa="Hola Juan Camilo, me interesa el menú digital con QR para mi negocio." href="#"><span data-en="I want my QR menu">Quiero mi menú QR</span></a></div></div>
+    <div class="ex rv"><div class="ic">🛠️</div><div><h3 data-en="Monthly maintenance">Mantenimiento mensual</h3><div class="p" data-en="US$25 / month">US$25 / mes</div><p data-en="Price, photo and promo updates whenever you need them, checks that everything works and WhatsApp support.">Cambios de precios, fotos y promociones cuando los necesite, revisión de que todo funcione y soporte por WhatsApp.</p><a class="btn ghost" data-wa="Hola Juan Camilo, me interesa el mantenimiento mensual de mi página." href="#"><span data-en="I want maintenance">Quiero mantenimiento</span></a></div></div>
   </div>
   <p class="note" data-en="The .com domain and Google ad spend are paid separately, as you decide. In Spain: from 199 €.">El dominio .com y la inversión en publicidad de Google se pagan aparte, según lo que usted decida. En España: desde 199 €.</p>
 </div></section>
